@@ -1,10 +1,10 @@
 {
-    "spider": "./spd.zip;md5;260ed9feb9da3e76147be7ee9e017005",
+    "spider": "./spd.zip;md5;437b0e3b2f91eeeeaa1adc73fca4f8d6",
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
             "key": "点我切源",
-            "name": "饭太硬改 1210",
+            "name": "饭太硬改 1218",
             "type": 3,
             "api": "csp_DouDouGuard",
             "indexs": 1,
@@ -43,16 +43,6 @@
             "ext": {
                 "Cloud-drive": "tvfan/Cloud-drive.txt"
             }
-        },
-        {
-            "key": "YGP",
-            "name": "🚀荐影┃预告片",
-            "type": 3,
-            "api": "csp_YGPGuard",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "hide": 1
         },
         {
             "key": "alllive",
@@ -99,6 +89,16 @@
                 "ratio": 1.597
             },
             "ext": [],
+            "hide": 1
+        },
+        {
+            "key": "AiDj",
+            "name": "❤️AI剧┃弹幕",
+            "type": 3,
+            "api": "csp_AiDjGuard",
+            "quickSearch": 0,
+            "searchable": 0,
+            "changeable": 0,
             "hide": 1
         },
         {
@@ -305,22 +305,6 @@
             "playerType": 2
         },
         {
-            "key": "AiDj",
-            "name": "❤️AI剧┃弹幕",
-            "type": 3,
-            "api": "csp_AiDjGuard",
-            "ext": {
-                "type": "video",
-                "name": "短剧",
-                "danMu": false
-            },
-            "indexs": 0,
-            "quickSearch": 0,
-            "searchable": 0,
-            "changeable": 0,
-            "hide": 1
-        },
-        {
             "key": "新6V",
             "name": "🧲新6V┃磁力",
             "type": 3,
@@ -344,18 +328,17 @@
             "hide": 1
         },
         {
-            "key": "看球",
-            "name": "⚽八八┃看球",
+            "key": "九五",
+            "name": "⚽九五┃看球",
             "type": 3,
-            "api": "csp_KanqiuGuard",
-            "timeout": 10,
+            "api": "csp_K9580Guard",
+            "timeout": 20,
             "searchable": 0,
-            "changeable": 0,
+            "changeable": 1,
             "style": {
                 "type": "list"
             },
-            "quickSearch": 0,
-            "hide": 1
+            "playerType": 2
         },
         {
             "key": "多多",
