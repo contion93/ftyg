@@ -692,10 +692,11 @@
             "epg": "https://gh-proxy.com/raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz"
         },
         {
-            "name": "咪咕.py",
-            "api": "./lib/migu.py",
+            "name": "华视界.py",
+            "url": "https://huashijie.tv/index.php/live/show.html",
+            "api": "./lib/huashijie.py",
             "timeZone": "Asia/Shanghai",
-            "timeout": 15,
+            "timeout": 30,
             "epg": "https://gh-proxy.com/raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz",
             "logo": "https://gcore.jsdelivr.net/gh/contion93/ftyg/logo/{name}.png"
         },
