@@ -685,6 +685,12 @@
             "logo": "https://gcore.jsdelivr.net/gh/contion93/ftyg/logo/{name}.png"
         },
         {
+            "name": "Supprise0901",
+            "url": "https://gh-proxy.com/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+            "epg": "https://gh-proxy.com/raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz",
+            "logo": "https://gcore.jsdelivr.net/gh/contion93/ftyg/logo/{name}.png"
+        },
+        {
             "name": "央视频.py",
             "api": "./lib/yangshipin.py",
             "timeZone": "Asia/Shanghai",
