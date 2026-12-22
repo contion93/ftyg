@@ -1,10 +1,10 @@
 {
-    "spider": "./spd.zip;md5;59126ce800be5972d1d4864b024aaabb",
+    "spider": "./spd.zip;md5;f78e7f35f6e342f27de9e855799248bd",
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
             "key": "点我切源",
-            "name": "饭太硬改 1219",
+            "name": "饭太硬改 1222",
             "type": 3,
             "api": "csp_DouDouGuard",
             "indexs": 1,
