@@ -1,10 +1,10 @@
 {
-    "spider": "./spd.zip;md5;f78e7f35f6e342f27de9e855799248bd",
+    "spider": "./spd.zip;md5;9d27dfc2e257edd2f1a0f34a115be155",
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
             "key": "点我切源",
-            "name": "饭太硬改 1222",
+            "name": "饭太硬改 1224",
             "type": 3,
             "api": "csp_DouDouGuard",
             "indexs": 1,
@@ -696,15 +696,6 @@
             "timeZone": "Asia/Shanghai",
             "timeout": 15,
             "epg": "https://gh-proxy.com/raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz"
-        },
-        {
-            "name": "华视界.py",
-            "url": "https://huashijie.tv/index.php/live/show.html",
-            "api": "./lib/huashijie.py",
-            "timeZone": "Asia/Shanghai",
-            "timeout": 30,
-            "epg": "https://gh-proxy.com/raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz",
-            "logo": "https://gcore.jsdelivr.net/gh/contion93/ftyg/logo/{name}.png"
         },
         {
             "name": "广播",

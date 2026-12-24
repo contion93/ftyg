@@ -74,5 +74,5 @@ class Spider(BaseSpider):
         return {
             "name": item["live_name"], "urls": urls, "format": HLS,
             "logo": urljoin(HOST + "/", logo) if logo else "",
-            "header": {"Referer": f"{HOST}/index.php/live/play/id/{item['live_id']}.html"},
+            "header": {"User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36", "Referer": f"{HOST}/index.php/live/play/id/{item['live_id']}.html"},
         }
