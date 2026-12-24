@@ -698,8 +698,18 @@
             "epg": "https://gh-proxy.com/raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz"
         },
         {
+            "name": "华视界.py",
+            "url": "https://huashijie.tv/index.php/live/show.html",
+            "api": "./lib/huashijie.py",
+            "timeZone": "Asia/Shanghai",
+            "timeout": 30,
+            "epg": "https://gh-proxy.com/raw.githubusercontent.com/kuke31/xmlgz/main/e.xml.gz",
+            "logo": "https://gcore.jsdelivr.net/gh/contion93/ftyg/logo/{name}.png"
+        },
+        {
             "name": "广播",
             "url": "./lib/FM.txt",
+            "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
             "logo": "https://gcore.jsdelivr.net/gh/contion93/ftyg/logo/{name}.jpg"
         }
     ]

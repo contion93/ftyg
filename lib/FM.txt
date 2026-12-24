@@ -1,7 +1,9 @@
 调频,#genre#
-西安音乐广播,http://stream3.xiancity.cn/4/sd/live.m3u8
+西安音乐广播,https://stream3.xiancity.cn/4/sd/live.m3u8
+西安音乐广播,https://lhttp-hw.qtfm.cn/live/1612/64k.mp3
+厦门音乐广播,https://rscdn.ajmide.com/r_1275/nglive_1275.m3u8
 厦门音乐广播,https://lhttp.qingting.fm/live/1739/64k.mp3
-音乐之声,http://ngcdn001.cnr.cn/live/yyzs/index.m3u8
-音乐之声,http://audiows003.cnr.cn/live/yyzs192/playlist.m3u8
-音乐之声,http://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8
-中国之声,http://ngcdn001.cnr.cn/live/zgzs/index.m3u8
+音乐之声,https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
+音乐之声,https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8
+中国之声,https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
+中国之声,https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8
